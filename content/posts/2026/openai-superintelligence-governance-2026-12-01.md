@@ -1,7 +1,7 @@
 ---
 title: 'OpenAI 提議替超級智慧設能力門檻，跨過之前要證明什麼？'
 publishedAt: '2026-12-01T05:00:00+08:00'
-status: draft
+status: published
 excerpt: 'OpenAI 提議讓超級智慧的能力上限隨安全證據調整，並在跨過每一道門檻前驗證防護。本文整理困惑度、可監測性與提案留下的問題。'
 tags:
   - OpenAI
