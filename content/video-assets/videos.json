@@ -1684,6 +1684,54 @@
         "range206Verified": true,
         "corsVerified": true
       }
+    },
+    "openai-superintelligence-governance-2026-12-01-notebooklm.mp4": {
+      "sourceSHA256": "143413642896d2d49693c27fa8da4a4839f2494ef3569b03307ab583181f576e",
+      "sourceBytes": 36579912,
+      "sourceStorage": {
+        "bucket": "terry-blog-prod-public-media",
+        "key": "private/originals/2026/143413642896d2d49693c27fa8da4a4839f2494ef3569b03307ab583181f576e.mp4"
+      },
+      "duration": 427.061406,
+      "audioPacketHash": "SHA256=02ce2908fc888dafdadd81617389f267c32d8bd16476ec80e8ea09105c7184d9",
+      "parameters": [
+        "-vf",
+        "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2",
+        "-c:v",
+        "libx264",
+        "-crf",
+        "24",
+        "-preset",
+        "medium",
+        "-threads",
+        "2",
+        "-r",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "copy",
+        "-movflags",
+        "+faststart"
+      ],
+      "video": {
+        "sha256": "e1df6972c597e5f94a85739bb68750c5f5b622fc419c549b157b05e501a8e594",
+        "bytes": 11256884,
+        "contentType": "video/mp4",
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/e1df6972c597e5f94a85739bb68750c5f5b622fc419c549b157b05e501a8e594.mp4",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      },
+      "poster": {
+        "sha256": "0311e4dc78f809bb5ee3821aba5139680107bef89fcf14b2e1643e8d7a88e788",
+        "bytes": 146504,
+        "contentType": "image/jpeg",
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/0311e4dc78f809bb5ee3821aba5139680107bef89fcf14b2e1643e8d7a88e788.jpg",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      }
     }
   }
 }
