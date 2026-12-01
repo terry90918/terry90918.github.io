@@ -8,6 +8,13 @@ tags:
 presentation:
   type: feature
   category: OpenAI
+  audio:
+    src: /audio/2026/openai-superintelligence-governance-2026-12-01.mp3
+    duration: 1397.098231
+  video:
+    src: https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/e1df6972c597e5f94a85739bb68750c5f5b622fc419c549b157b05e501a8e594.mp4
+    poster: https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/0311e4dc78f809bb5ee3821aba5139680107bef89fcf14b2e1643e8d7a88e788.jpg
+    title: 'OpenAI 超級智慧治理藍圖'
 ---
 
 作者：Terry Chen。本文依 OpenAI 2026 年 11 月 30 日的治理提案與 11 月 22 日的研究文章整理。
