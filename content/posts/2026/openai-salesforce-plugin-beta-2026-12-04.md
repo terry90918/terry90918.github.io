@@ -39,6 +39,6 @@ Salesforce 管理員先在 Setup 找到 Salesforce Go，開啟 Salesforce in Cha
 
 ## 原本只開放查詢的工作區，更新前先看新工具設定
 
-這次更新會替換部分查詢與變更紀錄的工具。原本限於查詢、但會自動啟用新工具的工作區，可先在 Salesforce 外掛的 **New tools** 設定選 **Only enable new read tools**，或停用所有新工具以便逐一審核。等新版工具出現，再檢查查詢所需的 `dispatch_readonly` 是否啟用，以及能變更紀錄的 `dispatch` 是否維持關閉。
+這次更新會替換部分查詢與變更紀錄的工具。原本只開放查詢、但會自動啟用新工具的工作區，請在更新抵達前，到 Salesforce 外掛的 **New tools** 選 **Only enable new read tools**，或停用所有新工具以便逐一審核。新版工具出現後，在 **Tools** 確認查詢用的 `dispatch_readonly` 已依需求啟用。若仍只開放查詢，但能變更紀錄的 `dispatch` 已啟用，就在同一頁關閉它。
 
 驗收時，先用同一個 Salesforce 帳號查詢一筆已知有權查看的紀錄。如果工作區允許寫入，再用測試紀錄確認允許的變更、畫面確認與 Salesforce 核准規則。遇到變更結果不明，先回 Salesforce 檢查紀錄再重試。這次更新最值得確認的，是新版工具生效後，原本的資料存取範圍和核准流程是否仍然符合團隊設定。[OpenAI Help Center](https://help.openai.com/en/articles/20001727-salesforce-plugin-in-chatgpt)
