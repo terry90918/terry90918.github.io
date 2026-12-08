@@ -1781,6 +1781,35 @@
         "corsVerified": true
       }
     },
+    "ai-daily-2026-12-02-notebooklm.mp4": {
+      "sourceSHA256": "3b28f5234e7f41938a7aec28779adbad88043d3937ba5a15f61ce79fc39ae64b",
+      "sourceBytes": 30250366,
+      "sourceStorage": {
+        "bucket": "terry-blog-prod-public-media",
+        "key": "private/source-videos/2026/3b28f5234e7f41938a7aec28779adbad88043d3937ba5a15f61ce79fc39ae64b.mp4"
+      },
+      "duration": 359.352018,
+      "audioPacketHash": "SHA256=51340aa69f3565c1cb266ffeeeed01db5afb875fed561a1121b1c58f4320fabf",
+      "parameters": ["-c", "copy", "-movflags", "+faststart"],
+      "video": {
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/a88520b3caeb4105f407e87de6590e08496336e8eb04f27f0869df26e6d4b94b.mp4",
+        "sha256": "a88520b3caeb4105f407e87de6590e08496336e8eb04f27f0869df26e6d4b94b",
+        "bytes": 30338023,
+        "contentType": "video/mp4",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      },
+      "poster": {
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/efcc1b74dd26983c5a4eeb073be96a0ba76e79768f449e2d6b193734ecd9fc40.jpg",
+        "sha256": "efcc1b74dd26983c5a4eeb073be96a0ba76e79768f449e2d6b193734ecd9fc40",
+        "bytes": 110635,
+        "contentType": "image/jpeg",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      }
+    },
     "openai-dots-plus-rollout-2026-12-03-notebooklm.mp4": {
       "sourceSHA256": "2ef5fb1f6c4bb5f4a7d926c9d39615560220a690ca39a5af5a10069b87d764db",
       "sourceBytes": 29154500,
