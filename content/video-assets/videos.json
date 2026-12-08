@@ -1810,6 +1810,49 @@
         "corsVerified": true
       }
     },
+    "openai-anthropic-post-quantum-migration-2026-12-08-notebooklm.mp4": {
+      "verificationDate": "2026-12-09",
+      "sourceSHA256": "51e66c1adb0a5585d9e92cad62f9cec239a2a8f6a463c780c4f9401c954c9150",
+      "sourceBytes": 23608968,
+      "sourceStorage": {
+        "bucket": "terry-blog-prod-public-media",
+        "key": "private/originals/2026/51e66c1adb0a5585d9e92cad62f9cec239a2a8f6a463c780c4f9401c954c9150.mp4"
+      },
+      "duration": 302.30059,
+      "audioPacketHash": "SHA256=0268b55aca161300f3e420d562f95a8cf7b3c00bf0d3aa1a4bb3d222749f1a97",
+      "parameters": [
+        "-c:v",
+        "libx264",
+        "-preset",
+        "fast",
+        "-crf",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "copy",
+        "-movflags",
+        "+faststart"
+      ],
+      "video": {
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/00938f7420f991cb5a0d92164b25310cad1967ec1a0af77c0217b900d7e6411e.mp4",
+        "sha256": "00938f7420f991cb5a0d92164b25310cad1967ec1a0af77c0217b900d7e6411e",
+        "bytes": 7411483,
+        "contentType": "video/mp4",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      },
+      "poster": {
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/77e51c569b2dffc4e874e4eba974cba7c748cfa44474fbce1bcb9b406f113eaf.jpg",
+        "sha256": "77e51c569b2dffc4e874e4eba974cba7c748cfa44474fbce1bcb9b406f113eaf",
+        "bytes": 56360,
+        "contentType": "image/jpeg",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      }
+    },
     "openai-dots-plus-rollout-2026-12-03-notebooklm.mp4": {
       "sourceSHA256": "2ef5fb1f6c4bb5f4a7d926c9d39615560220a690ca39a5af5a10069b87d764db",
       "sourceBytes": 29154500,
