@@ -1811,6 +1811,7 @@
       }
     },
     "openai-anthropic-post-quantum-migration-2026-12-08-notebooklm.mp4": {
+      "verificationDate": "2026-12-09",
       "sourceSHA256": "51e66c1adb0a5585d9e92cad62f9cec239a2a8f6a463c780c4f9401c954c9150",
       "sourceBytes": 23608968,
       "sourceStorage": {

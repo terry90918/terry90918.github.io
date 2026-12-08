@@ -28,11 +28,11 @@ OpenAI 與 Anthropic 在 2026 年 12 月 5 日表示，兩家公司將把自家�
 
 ## 三份公開文件各自說了什麼
 
-| 日期       | 發布者                       | 公布事項                                                                  |
-| ---------- | ---------------------------- | ------------------------------------------------------------------------- |
-| 12 月 2 日 | 美國國家安全局（NSA）        | 要求美國國家安全系統的所有者、營運者與供應商加速遷移，優先落實 CNSA 2.0。 |
-| 12 月 2 日 | OpenAI、Anthropic 等九家公司 | 支持美國政府加速採用 NIST 後量子密碼標準的指引。                          |
-| 12 月 5 日 | OpenAI、Anthropic            | 說明各自研究發現的披露範圍，並公布自家系統提前遷移的時程。                |
+| 日期       | 發布者                       | 公布事項                                                                                          |
+| ---------- | ---------------------------- | ------------------------------------------------------------------------------------------------- |
+| 12 月 2 日 | 美國國家安全局（NSA）        | 建議美國國家安全系統的所有者、營運者與供應商加速遷移，並要求系統所有者及營運者優先落實 CNSA 2.0。 |
+| 12 月 2 日 | OpenAI、Anthropic 等九家公司 | 支持美國政府加速採用 NIST 後量子密碼標準的指引。                                                  |
+| 12 月 5 日 | OpenAI、Anthropic            | 說明各自研究發現的披露範圍，並公布自家系統提前遷移的時程。                                        |
 
 [NSA 遷移公告](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) · [12 月 2 日九家公司聯合聲明](https://openai.com/index/joint-statement-post-quantum-cryptography/) · [12 月 5 日聯合聲明](https://openai.com/index/joint-statement-recent-advances-cryptography/)
 
