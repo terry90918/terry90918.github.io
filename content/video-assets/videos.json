@@ -1780,6 +1780,35 @@
         "range206Verified": true,
         "corsVerified": true
       }
+    },
+    "ai-daily-2026-12-03-notebooklm.mp4": {
+      "sourceSHA256": "6de7e75c0a5e6e94f38c3e694f9f39551b89f55455dbb5a07098859d7b59af55",
+      "sourceBytes": 9811874,
+      "sourceStorage": {
+        "bucket": "terry-blog-prod-public-media",
+        "key": "private/source-videos/2026/6de7e75c0a5e6e94f38c3e694f9f39551b89f55455dbb5a07098859d7b59af55.mp4"
+      },
+      "duration": 329.783492,
+      "audioPacketHash": "SHA256=81783241837f55313e71c2784c6bd1fe4891d6528b139943b013e8ae24790775",
+      "parameters": ["-c", "copy", "-movflags", "+faststart"],
+      "video": {
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/6de7e75c0a5e6e94f38c3e694f9f39551b89f55455dbb5a07098859d7b59af55.mp4",
+        "sha256": "6de7e75c0a5e6e94f38c3e694f9f39551b89f55455dbb5a07098859d7b59af55",
+        "bytes": 9811874,
+        "contentType": "video/mp4",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      },
+      "poster": {
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/4d0d3520f1b9e2d8f0127461343112aad6afbe563b904327e6aaa2410f7a4190.jpg",
+        "sha256": "4d0d3520f1b9e2d8f0127461343112aad6afbe563b904327e6aaa2410f7a4190",
+        "bytes": 103515,
+        "contentType": "image/jpeg",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      }
     }
   }
 }
