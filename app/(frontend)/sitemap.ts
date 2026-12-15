@@ -19,32 +19,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/posts/openai',
     '/posts/pstack',
     '/posts/harness2',
-    '/cv',
     ...WORK_CASES.map((work) => `/work/${work.slug}`),
   ]
-  return [
-    ...paths.map((path) => ({
-      url: `${baseUrl}${path}`,
-      changeFrequency: 'weekly' as const,
-      priority: path === '/' ? 1 : 0.7,
-    })),
-    ...locales.flatMap((locale) =>
-      ['', '/contact', ...projectSlugs.map((slug) => `/case-study/${slug}`)].map((route) => ({
-        url: `${baseUrl}/cv/${locale}${route}`,
-        alternates: {
-          languages: {
-            'zh-TW': `${baseUrl}/cv/zh-TW${route}`,
-            en: `${baseUrl}/cv/en${route}`,
-          },
-        },
-        changeFrequency: 'monthly' as const,
-        priority: 0.7,
-      }))
-    ),
-    ...posts.map((post) => ({
-      url: `${baseUrl}${getPostHref(post)}`,
-      changeFrequency: 'monthly' as const,
-      priority: 0.8,
-    })),
-  ]
+  const cvRoutes = ['', '/contact', ...projectSlugs.map((slug) => `/case-study/${slug}`)]
+  const cvPaths = locales.flatMap((locale) => cvRoutes.map((route) => `/cv/${locale}${route}`))
+  const postPaths = posts.map(getPostHref)
+
+  return [...paths, ...cvPaths, ...postPaths].map((path) => ({ url: `${baseUrl}${path}` }))
 }
