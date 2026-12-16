@@ -1968,6 +1968,53 @@
         "range206Verified": true,
         "corsVerified": true
       }
+    },
+    "agent-sdlc-verification-and-review-notebooklm.mp4": {
+      "verificationDate": "2026-12-16",
+      "sourceSHA256": "cb71abcd42a6a997f3c89d151c97820c62fb80ac075760ce579ee121da5b5f87",
+      "sourceBytes": 38751353,
+      "sourceStorage": {
+        "bucket": "terry-blog-prod-public-media",
+        "key": "private/originals/2026/cb71abcd42a6a997f3c89d151c97820c62fb80ac075760ce579ee121da5b5f87.mp4"
+      },
+      "duration": 511.651701,
+      "audioPacketHash": "SHA256=2539da5cb9d3a834404a156f2638de07a48bf645385e6189a91e0b331bab9072",
+      "parameters": [
+        "-vf",
+        "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "fast",
+        "-crf",
+        "24",
+        "-r",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "copy",
+        "-movflags",
+        "+faststart"
+      ],
+      "video": {
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/65c785429fa5eb6b96726f8b44252055ebe0a647eb81f1a07a706117d9e3dc14.mp4",
+        "sha256": "65c785429fa5eb6b96726f8b44252055ebe0a647eb81f1a07a706117d9e3dc14",
+        "bytes": 11801432,
+        "contentType": "video/mp4",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      },
+      "poster": {
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/1f88e885d50b01e2f10fe006a48662926e0172efc67f22b8e44a4e7c01c4848d.jpg",
+        "sha256": "1f88e885d50b01e2f10fe006a48662926e0172efc67f22b8e44a4e7c01c4848d",
+        "bytes": 126692,
+        "contentType": "image/jpeg",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      }
     }
   }
 }

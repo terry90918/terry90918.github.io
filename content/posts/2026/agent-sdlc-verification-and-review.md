@@ -10,6 +10,16 @@ tags:
   - software-engineering
   - testing
 metaDescription: '以報表匯出為例，說明如何為 coding agent 設計可執行的規則、可重跑的驗收，以及可追溯的 PR 審查與發版流程。'
+presentation:
+  type: feature
+  category: 軟體工程
+  audio:
+    src: /audio/2026/agent-sdlc-verification-and-review.mp3
+    duration: 1012.204263
+  video:
+    src: https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/65c785429fa5eb6b96726f8b44252055ebe0a647eb81f1a07a706117d9e3dc14.mp4
+    poster: https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/1f88e885d50b01e2f10fe006a48662926e0172efc67f22b8e44a4e7c01c4848d.jpg
+    title: 'Agent 開完 PR 之後，誰還在等誰？｜解說影片'
 ---
 
 報表匯出功能多了一個日期篩選。Agent 開了 PR，CI 也全綠。工程師審查時用跨日的資料試了一次，發現 CSV 少了當天晚上最後一筆紀錄。Agent 修好後，隔天另一張報表的 PR 又出現相同問題。
