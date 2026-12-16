@@ -300,20 +300,6 @@
     "slug": "numbers-must-have-source",
     "tags": ["debugging-diagnostics", "debugging", "discipline", "verification"]
   },
-  "openai-batch-api-file-size-limit": {
-    "sourcePath": "~/.claude/skills/learned/openai-batch-api-file-size-limit.md",
-    "publishedAt": "2026-04-01T21:21:00+08:00",
-    "title": "OpenAI Batch API 檔案大小限制與分批策略",
-    "slug": "openai-batch-api-file-size-limit",
-    "tags": ["business-logic-algorithms", "openai", "batch-api", "optimization"]
-  },
-  "openai-gpt5-max-completion-tokens": {
-    "sourcePath": "~/.claude/skills/learned/openai-gpt5-max-completion-tokens.md",
-    "publishedAt": "2026-03-30T10:16:00+08:00",
-    "title": "GPT-5 Max Completion Tokens 的設定陷阱",
-    "slug": "openai-gpt5-max-completion-tokens",
-    "tags": ["business-logic-algorithms", "openai", "gpt", "tokens"]
-  },
   "parallel-research-to-notion-workflow": {
     "sourcePath": "~/.claude/skills/learned/parallel-research-to-notion-workflow.md",
     "publishedAt": "2026-04-03T22:39:00+08:00",
