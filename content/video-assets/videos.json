@@ -2015,6 +2015,47 @@
         "range206Verified": true,
         "corsVerified": true
       }
+    },
+    "openai-gpt-6-3-astra-2026-12-14-notebooklm.mp4": {
+      "verificationDate": "2026-12-16",
+      "sourceSHA256": "dc02bdd5738d110e34aeb90ce907a180c6197f487d21dd3456cf2c14c014c796",
+      "sourceBytes": 25342106,
+      "sourceStorage": {
+        "bucket": "terry-blog-prod-public-media",
+        "key": "private/originals/2026/dc02bdd5738d110e34aeb90ce907a180c6197f487d21dd3456cf2c14c014c796.mp4"
+      },
+      "duration": 327.93542,
+      "audioPacketHash": "SHA256=b46fa805664ebeb6d8334887427c4de8cf86abd4a8108a8ab7aa0ebd3a237c9e",
+      "parameters": [
+        "-c:v",
+        "libx264",
+        "-crf",
+        "23",
+        "-preset",
+        "fast",
+        "-c:a",
+        "copy",
+        "-movflags",
+        "+faststart"
+      ],
+      "video": {
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/d9d51c7a77314d9f9e6a8e2b74578ecea21b6428d46c4ab8b46f1bf2a7f678c4.mp4",
+        "sha256": "d9d51c7a77314d9f9e6a8e2b74578ecea21b6428d46c4ab8b46f1bf2a7f678c4",
+        "bytes": 8276317,
+        "contentType": "video/mp4",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      },
+      "poster": {
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/33842d7915849035f2d0ce2fe2722f58504242e7f7051c4487cdae6c565695d8.jpg",
+        "sha256": "33842d7915849035f2d0ce2fe2722f58504242e7f7051c4487cdae6c565695d8",
+        "bytes": 98185,
+        "contentType": "image/jpeg",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      }
     }
   }
 }
