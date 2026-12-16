@@ -30,7 +30,7 @@
 
 ## Verification and delivery
 
-- 使用 `bun install --frozen-lockfile` 安裝依賴。Woodpecker 與 Pages 使用 Bun 1.3.14，版本以各自的 workflow 為準。開發預覽用 `bun dev`。
+- 使用 `bun install --frozen-lockfile` 安裝依賴。Woodpecker 與 Pages 使用 Bun 1.4.5，版本以各自的 workflow 為準。開發預覽用 `bun dev`。
 - pre-commit 執行 `bun run verify:quick`（格式、lint、型別、單元與整合）；Woodpecker 執行 `bun run verify`，包含同一組檢查、正式 build，以及針對當次 `out/` 的 E2E。順序以 `scripts/verify.mjs` 為準。格式不符時先執行 `bun format` 修正。
 - 本機驗證包括全專案 lint、TypeScript、單元測試、正式 build，以及變更涉及的瀏覽器流程。
 - 首頁測試會讀取全部文章；資源競爭造成逾時時，以 `bun run test --maxWorkers=1 --testTimeout=60000` 重跑並保留原斷言，記錄執行方式。
