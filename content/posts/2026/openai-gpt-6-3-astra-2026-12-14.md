@@ -23,7 +23,7 @@ OpenAI 於 2026 年 12 月 11 日公布 GPT-6.3 Astra。新版模型開始在 Ch
 
 公告列出的推出方案是 Plus、Pro、Business、Edu 和 Enterprise。Work 與 Codex 可能在不同時間取得資格。即使模型清單已顯示 GPT-6.3 Astra，原本的對話仍可能選在舊版，尤其是手機端。使用 ChatGPT 帳號登入 Codex CLI 時，Help Center 列出的最低版本為 0.177.1。Enterprise 和 Edu 還需依工作區角色確認權限，Business 的席位也會影響可見的推理等級。[ChatGPT 模型選擇說明](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt)
 
-OpenAI 表示 Plus、Pro 和 Business 的 GPT-6.3 Astra 使用量約為 GPT-6.2 Astra 的三倍。這個數字是兩代 Astra 的用量比較。Work 與 Codex 仍依各自適用的用量規則計算。依 Help Center，較高的推理等級可能更快用掉 Work 與 Codex 額度，這些用量也和 Chat 裡的 Pro 訊息分開計算。[OpenAI 發布公告](https://openai.com/index/introducing-gpt-6-3-astra/) · [ChatGPT 模型選擇說明](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt)
+OpenAI 表示 Plus、Pro 和 Business 的 GPT-6.3 Astra 使用量約為 GPT-6.2 Astra 的三倍。這個數字是兩代 Astra 的用量比較。Work 與 Codex 仍依各自適用的用量規則計算。依 Help Center，較高的推理等級可能更快用掉 Work 與 Codex 額度，仍採分開計量的帳號，Work 與 Codex 的用量和 Chat 裡的 Pro 推理分開計算。Pro 帳號與符合資格的自助式 Business 工作區 Standard、Premium 席位，則由 ChatGPT 與 Codex 共用方案內額度。Chat 裡選擇 Pro 推理也會計入共用額度。Plus 正在分批推出共用額度。[OpenAI 發布公告](https://openai.com/index/introducing-gpt-6-3-astra/) · [ChatGPT 模型選擇說明](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt)
 
 ## 直接分析錄音與影片
 
