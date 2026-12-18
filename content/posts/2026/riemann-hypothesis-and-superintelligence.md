@@ -6,6 +6,16 @@ slug: 'riemann-hypothesis-and-superintelligence'
 excerpt: 'Claude 協助完成的黎曼猜想證明通過 Lean 形式驗證。從 Alexandr Wang 對超級智慧的判斷，談 AI 研究成果的驗證、理解與決策。'
 tags: ['人工智慧', '數學', 'AI 安全']
 metaDescription: '從 Claude 協助完成的黎曼猜想證明與 Alexandr Wang 的超級智慧觀點出發，探討形式驗證、研究自動化與人類如何保有決策權。'
+presentation:
+  type: feature
+  category: 人工智慧
+  audio:
+    src: /audio/2026/riemann-hypothesis-and-superintelligence.mp3
+    duration: 1029.921088
+  video:
+    src: https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/e7223c8af1362045627fe1771f2ab10401cb14138d239eafbdeb1b8ddd47f13b.mp4
+    poster: https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/b2fb96772813b150bb887cd7909c043b9c3dae464d2904935ceabe9f0807e94c.jpg
+    title: '從黎曼猜想到超級智慧：AI 做出發現之後，誰來驗證？'
 ---
 
 2026 年 11 月 20 日，數學家 Levent Alpöge 公布一份與 Claude 合作完成的黎曼猜想證明。黎曼猜想與質數的分布有關，也是克雷數學研究所列出的千禧年難題之一。這份證明已通過 Lean 的形式驗證。克雷數學研究所在 12 月 4 日的聲明中，肯定這項進展的歷史意義，也指出數學界還需要時間理解證明，獎項評估仍會依循既有程序。 [克雷數學研究所聲明](https://www.claymath.org/news/millennium-prize-problems-update/)
