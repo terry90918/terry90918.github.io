@@ -21,7 +21,9 @@ OpenAI 在 12 月 23 日的 ChatGPT 版本說明中宣布，開始向全球付�
 
 ## 在 ChatGPT 裡要用哪個推理設定？
 
-這次推出的範圍涵蓋所有付費方案的網頁和桌面版。在 ChatGPT 中，請切換到 Work 並啟用較高的推理設定。Instant 暫不支援。符合資格的帳號預設會啟用這項功能，受管理的工作區則可向管理員確認權限。[OpenAI 聲音生成說明](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex)
+這次推出的範圍涵蓋所有付費方案的網頁和桌面版。如果 ChatGPT 仍有獨立的 Work 分頁，請切換到 Work 並啟用較高的推理設定。Instant 暫不支援。符合資格的帳號預設會啟用這項功能，受管理的工作區則可向管理員確認權限。[OpenAI 聲音生成說明](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex)
+
+如果 Chat 和 Work 已合併，點選輸入框中的模型名稱，開啟滑桿並選擇較高的推理等級。[Chat 與 Work 合併說明](https://help.openai.com/en/articles/20001733)
 
 聲音生成有用量限制。OpenAI 在這份說明中未列出各方案的生成次數或重設時間。這項功能目前無法透過 API 使用。
 
