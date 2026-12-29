@@ -1,82 +1,54 @@
 ---
-title: '用 Whisper 轉錄 Telegram 語音訊息'
-publishedAt: '2026-03-22T18:26:00+08:00'
-status: 'draft'
+title: '用 Whisper 轉錄 Telegram 語音訊息，從 .oga 到可搜尋的文字'
+excerpt: '從 Telegram Bot API 取得語音檔，使用 OpenAI Whisper 在本機轉錄中文，並對照原音校對人名和數字。'
 slug: 'telegram-voice-transcription'
-tags:
-  - tooling-workflow
-  - telegram
-  - whisper
-  - transcription
-  - automation
+publishedAt: '2026-12-29T22:43:30+08:00'
+status: published
+tags: ['OpenAI', 'Whisper', 'Telegram']
+presentation:
+  type: feature
+  category: OpenAI
+  audio:
+    src: /audio/2026/telegram-voice-transcription.mp3
+    duration: 1104.851882
+  video:
+    src: https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/6e1af3e32f2c7b36e30011747e67f1eff22270a8eec1f1aa1cca19b667d9d573.mp4
+    poster: https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/a24256aa3d6b2777546130a66092b0d1e7e2c30741523b756aaead4dfd35c68a.jpg
+    title: '用 Whisper 轉錄 Telegram 語音訊息'
 ---
 
-## 背景
+收到一段 Telegram 語音，想把裡面的日期和待辦事項留在筆記裡，我會先把錄音存成檔案，再用 Whisper 轉成文字。這樣可以直接搜尋內容，也能回到原音核對容易聽錯的地方。
 
-在日常工作中，我經常透過 Telegram 收到語音訊息。雖然語音很便捷，但 Claude Code 無法直接「聽」音檔，必須先轉錄成文字才能理解內容。Telegram 語音訊息以 .oga 格式傳送，若要處理這類附件，需要一套可靠的轉錄 Pipeline。
+## 先取得語音檔
 
-## 解決方案
+如果已經有下載好的檔案，直接從下一步開始。透過 Telegram Bot API 收到語音時，從訊息的 voice.file_id 取得檔案識別碼，交給 getFile。回傳的 file_path 用來組成下載網址。使用 Telegram 提供的 Bot API 服務時，下載上限是 20 MB，連結至少有效一小時。[Telegram Voice](https://core.telegram.org/bots/api#voice) · [Telegram getFile](https://core.telegram.org/bots/api#getfile)
 
-我在 podcast-to-blog 外掛中找到了一個現成的 Whisper 轉錄腳本，可以轉錄語音檔案並輸出文字。整個流程分為三步：
+下載網址含有機器人的權杖，記錄工作進度時只留下本機檔名。以下用 voice.oga 作為範例，若檔案名稱不同，換成實際路徑即可。
 
-### 第一步：下載附件
+## 在本機安裝 Whisper
 
-使用 `download_attachment` 工具取得語音檔案的本機路徑。
-
-### 第二步：運行轉錄腳本
-
-轉到 podcast-to-blog 外掛目錄，執行 Whisper 轉錄：
+OpenAI 的開源 Whisper 需要 FFmpeg 讀取音訊。以下是 macOS 範例，使用 Homebrew 安裝 FFmpeg，再在獨立的 Python 環境安裝 openai-whisper。[OpenAI Whisper 安裝與使用說明](https://github.com/openai/whisper)
 
 ```bash
-cd /Users/terrychen/Documents/Github/terry90918/jurislm-claude-plugins/plugins/podcast-to-blog
-python3 scripts/transcribe.py <voice_file.oga> \
-  --model small \
-  --language zh \
-  --output /tmp/voice_transcript.txt
-```
-
-關鍵參數說明：
-
-- `--model small`：使用 small 模型（中文轉錄的最佳平衡點）
-- `--language zh`：指定轉錄語言為中文
-- `--output`：指定輸出文字檔的路徑
-
-### 第三步：讀取結果
-
-轉錄完成後，用 `Read /tmp/voice_transcript.txt` 讀取轉錄的文字內容。
-
-## 模型選擇
-
-Whisper 提供多個模型大小，各有不同的速度和準確度權衡：
-
-| 模型         | 執行速度 | 中文品質         | 建議場景                |
-| ------------ | -------- | ---------------- | ----------------------- |
-| tiny         | 最快     | 差（常出現亂碼） | 不建議用於中文          |
-| small        | 中等     | 良好             | **預設選擇**            |
-| medium/large | 較慢     | 最佳             | 當 small 品質不足時升級 |
-
-在實務上，**small 模型是最平衡的選擇**。它的轉錄速度足夠快，對中文的識別效果也很不錯，不會因為使用 tiny 模型而產生大量錯誤。只有在轉錄結果品質明顯不足時，才需要升級到 medium 或 large 模型。
-
-## 依賴安裝
-
-在使用轉錄腳本前，確保以下工具已安裝：
-
-```bash
-# 安裝 FFmpeg（用於音訊格式轉換）
 brew install ffmpeg
-
-# 安裝 OpenAI Whisper
-pip install openai-whisper
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install openai-whisper
+whisper --help
 ```
 
-podcast-to-blog 外掛本身提供了 `scripts/transcribe.py` 檔案，無需另外安裝。
+如果最後一步顯示找不到 Python 直譯器，先用 command -v whisper 確認執行檔是否來自剛建立的環境。舊環境留下的執行檔可能仍指向已移除的 Python 版本。
 
-## 何時使用這套方案
+## 保留逐字稿和時間碼
 
-這套轉錄 Pipeline 適用於以下情況：
+我會先用多語言的 small 模型試一段中文。首次執行需要下載模型權重。指定 zh 表示中文，transcribe 會保留原語言。若需要純文字和帶時間碼的字幕，使用 all 一次輸出多種格式。
 
-- **收到 Telegram 語音訊息**：當 attachment_file_id 類型為 voice 時
-- **需要理解口述內容**：用戶透過語音傳達指令或複雜資訊時
-- **快速文字化**：比手動抄寫快得多，且支援中文語境
+```bash
+whisper voice.oga --model small --language zh --task transcribe --output_dir transcripts --output_format all
+```
 
-有了這套流程，無論是長篇語音筆記、快速口述指令，或是臨時的想法記錄，都能迅速轉換成可搜尋、可編輯的文字形式。
+在 transcripts 目錄裡，voice.txt 適合搜尋和整理，voice.srt 可以幫你定位原音。中文轉錄可能混用繁簡字，發布前還要校對。
+
+## 怎麼判斷要不要換模型？
+
+我會先挑一段有人名、數字和背景噪音的錄音，比對逐字稿和原音。像「週四下午兩點」和「週五下午兩點」只差一個字，卻會改變行程。若 small 常漏掉這類資訊，再用 medium 跑同一段，比較錯誤和耗時，決定是否值得換模型。
