@@ -1,6 +1,6 @@
 {
   "origin": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com",
-  "verificationDate": "2026-12-03",
+  "verificationDate": "2026-12-29",
   "assets": {
     "openai-healthcare-2026-11-17-notebooklm.mp4": {
       "sourceSHA256": "f82c4895e6119007a8f7188529c6273eaff58321ccdbcb8f31501a87cb462156",
@@ -2177,6 +2177,54 @@
         "sha256": "c2dfd93fd95b6ece54b6da65c77e4de25cc8b86fd451108d1bc6d445a09b5d35",
         "bytes": 138977,
         "contentType": "image/jpeg",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      }
+    },
+    "ai-daily-2026-12-07-notebooklm.mp4": {
+      "sourceSHA256": "7151be39d4f4967c8a299f41e766a7f28fd9825e338a3082a83be76891ba3462",
+      "sourceBytes": 41434112,
+      "sourceStorage": {
+        "bucket": "terry-blog-prod-public-media",
+        "key": "private/originals/2026/7151be39d4f4967c8a299f41e766a7f28fd9825e338a3082a83be76891ba3462.mp4"
+      },
+      "duration": 492.982857,
+      "audioPacketHash": "SHA256=ddade995b233a2f48fe076c1a4730381e9e5e68b6d601237c1830b77037c0130",
+      "parameters": [
+        "-vf",
+        "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2",
+        "-c:v",
+        "libx264",
+        "-crf",
+        "24",
+        "-preset",
+        "medium",
+        "-threads",
+        "2",
+        "-r",
+        "24",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "copy",
+        "-movflags",
+        "+faststart"
+      ],
+      "video": {
+        "sha256": "81962b6f782889219f8d83409208858e65f5d16de6d1e2c9a3faaf6ca3b15196",
+        "bytes": 12731285,
+        "contentType": "video/mp4",
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/videos/2026/81962b6f782889219f8d83409208858e65f5d16de6d1e2c9a3faaf6ca3b15196.mp4",
+        "publicHashVerified": true,
+        "range206Verified": true,
+        "corsVerified": true
+      },
+      "poster": {
+        "sha256": "0db6acd8afa3d2f53a1bc51aa186fbdc83cbf339113b225928f6998ebe4c995b",
+        "bytes": 126198,
+        "contentType": "image/jpeg",
+        "url": "https://terry-blog-prod-public-media.nbg1.your-objectstorage.com/posters/2026/0db6acd8afa3d2f53a1bc51aa186fbdc83cbf339113b225928f6998ebe4c995b.jpg",
         "publicHashVerified": true,
         "range206Verified": true,
         "corsVerified": true
