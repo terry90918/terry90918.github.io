@@ -48,7 +48,7 @@ OpenAI 開始在全球向 ChatGPT Pro 和 Business 分批推出 Dotmail。截至
 
 在 Plus、Pro 和 Business，你可以請 dot 用自己的地址向廠商詢價。廠商直接回信時，報價和附件會進入 dot 的收件匣。你可以先交代「等兩家都回覆後，比較報價並通知我」，讓 dot 接著處理，省去逐封轉寄的步驟。只有你能交辦或變更任務。廠商回信本身不會啟動新任務，也不會授權 dot 寄信。[Dotmail 收件與回覆規則](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email)
 
-如果你已授權寄信，系統會檢查內容和收件人是否符合指示。通過後，dot 可以直接寄出。你把客戶列在「收件人」或「副本」時，回覆也可能寄給客戶。只想自己先看草稿，就單獨轉寄給 dot，寫明「請擬一封回信給我看，先別寄出」。轉寄正文裡的地址不會自動加入收件人。[Dotmail 寄信與核准規則](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email)
+如果你已授權寄信，系統會檢查內容和收件人是否符合指示。通過後，dot 可以直接寄出。如果對方要求 dot 把報價寄給另一位同事，而你的指示沒有涵蓋這位收件人，dot 必須先取得你的核准。請回到與 dot 的對話查看核准要求，確認收件人和內文後再決定是否寄出。你把客戶列在「收件人」或「副本」時，回覆也可能寄給客戶。只想自己先看草稿，就單獨轉寄給 dot，寫明「請擬一封回信給我看，先別寄出」。轉寄正文裡的地址不會自動加入收件人。[Dotmail 寄信與核准規則](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email)
 
 Enterprise 預覽期間，只有你寄出的信會送達 dot。客戶回信仍要由你轉寄。dot 預設只回覆你，主動寄新信也只能寄給你。[Dotmail 方案差異](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email)
 
